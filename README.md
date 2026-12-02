@@ -14,7 +14,7 @@ Entry for the make.fun bounty **One Pound, One Perfect Banana Cake**
 eggs and very ripe bananas, with mixing and baking steps (times and
 temperatures in °C and °F), two variations and three fail-proof tips
 covering a moist crumb, an even rise and a banana flavour that comes
-through. The text is 956 characters, inside the 1–1000 character gate.
+through. The text is 992 characters, inside the 1–1000 character gate.
 
 ## Run it
 
